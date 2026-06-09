@@ -2007,7 +2007,7 @@ a {
 
 .turn-status {
     position: absolute;
-    left: calc(50% + 170px);
+    left: 18px;
     bottom: 26px;
     z-index: 13;
 
@@ -2024,8 +2024,6 @@ a {
 
     color: #d8c8bd;
     font-size: 22px;
-
-    transform: translateX(-50%);
 }
 
 .turn-status span {
@@ -2267,7 +2265,7 @@ a {
 
 .current-color-indicator {
     position: absolute;
-    left: calc(50% + 170px);
+    left: 18px;
     bottom: 88px;
     z-index: 13;
 
@@ -2284,8 +2282,6 @@ a {
 
     color: #e8d4c2;
     font-size: 17px;
-
-    transform: translateX(-50%);
 }
 
 .current-color-indicator[hidden] {
